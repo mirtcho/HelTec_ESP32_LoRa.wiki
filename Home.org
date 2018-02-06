@@ -1,0 +1,6 @@
+Welcome to the HelTec_ESP32_LoRa wiki!
+
+This repository contains Arduino library and example sketches
+
+The used hardware module is shown below
+

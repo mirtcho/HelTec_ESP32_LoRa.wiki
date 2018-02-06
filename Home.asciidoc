@@ -1,3 +1,0 @@
-Welcome to the HelTec_ESP32_LoRa wiki!
-
-This repository contains arduino 
