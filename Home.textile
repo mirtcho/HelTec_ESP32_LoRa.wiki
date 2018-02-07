@@ -4,7 +4,7 @@ This repository contains Arduino library and example sketches
 
 The used hardware module is shown below
 
- "picture1":https://github.com/mirtcho/HelTec_ESP32_LoRa/blob/master/pictures/IMG_8962.png
+!https://github.com/mirtcho/HelTec_ESP32_LoRa/blob/master/pictures/IMG_8962.png!
 
 !https://github.com/mirtcho/HelTec_ESP32_LoRa/blob/master/pictures/IMG_8963.png!:http://myurl/.
 
